@@ -1,0 +1,29 @@
+; Minimal CANopen master DCF for ros2_canopen device_container
+; This file provides required master_config parameter presence.
+
+[FileInfo]
+FileName=master.dcf
+FileVersion=0x01
+EDSVersion=4.0
+
+[DeviceInfo]
+VendorName=ros2_canopen
+ProductName=CANopen Master
+ProductNumber=0x00000000
+RevisionNumber=0x00000000
+
+[Comments]
+Lines=1
+Line1=Minimal DCF only to satisfy master_config parameter, actual runtime uses bus.yml
+
+[MandatoryObjects]
+SupportedObjects=1
+1=0x1000
+
+[1000]
+ParameterName=Device Type
+ObjectType=0x7
+DataType=0x0007
+AccessType=ro
+DefaultValue=0x00000000
+PDOMapping=0

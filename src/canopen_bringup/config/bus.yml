@@ -1,0 +1,62 @@
+master:
+  node_id: 1
+  namespace: "/master"
+  driver: "ros2_canopen::MasterDriver"
+  package: "canopen_master_driver"
+  # 心跳生产者周期，单位毫秒
+  heartbeat_producer: 100
+  # 同步周期，单位微秒
+  sync_period: 10000
+
+zeroerr_motor:
+  node_id: 4
+  namespace: "/zeroerr"
+  driver: "ros2_canopen::Cia402Driver"
+  package: "canopen_402_driver"
+  dcf: "@BUS_CONFIG_PATH@/ZeroErr_Driver_V1.5.eds"
+  period: 10
+  revision_number: 0
+  boot_timeout_ms: 2000
+  sdo:
+    - { index: 0x6060, sub_index: 0, value: "1" }    # Set operation mode to Profile Position (PP)
+    - { index: 0x60C2, sub_index: 1, value: "50" }   # Interpolation time period = 50ms
+    - { index: 0x60C2, sub_index: 2, value: "-3" }   # Time base 10^-3 s
+    - { index: 0x6081, sub_index: 0, value: "1000" } # profile_velocity
+    - { index: 0x6083, sub_index: 0, value: "2000" } # profile_acceleration
+    - { index: 0x6084, sub_index: 0, value: "2000" } # profile_deceleration
+  tpdo:
+    1:
+      enabled: true
+      cob_id: "auto"
+      transmission: 0x01
+      mapping:
+        - { index: 0x6041, sub_index: 0 } # statusword
+        - { index: 0x6061, sub_index: 0 } # modes of operation display
+    2:
+      enabled: true
+      cob_id: "auto"
+      transmission: 0x01
+      mapping:
+        - { index: 0x6064, sub_index: 0 } # position actual value
+        - { index: 0x606C, sub_index: 0 } # velocity actual value
+    3:
+      enabled: false
+    4:
+      enabled: false
+  rpdo:
+    1:
+      enabled: true
+      cob_id: "auto"
+      mapping:
+        - { index: 0x6040, sub_index: 0 } # controlword
+        - { index: 0x6060, sub_index: 0 } # modes of operation
+    2:
+      enabled: true
+      cob_id: "auto"
+      mapping:
+        - { index: 0x607A, sub_index: 0 } # target position
+        - { index: 0x60FF, sub_index: 0 } # target velocity
+    3:
+      enabled: false
+    4:
+      enabled: false

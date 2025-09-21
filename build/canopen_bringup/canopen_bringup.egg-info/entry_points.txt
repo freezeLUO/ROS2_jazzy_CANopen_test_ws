@@ -1,0 +1,2 @@
+[console_scripts]
+pp_set_target = canopen_bringup.pp_set_target:main

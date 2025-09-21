@@ -1,0 +1,22 @@
+[1.157s] Invoking command in '/home/freeze/workspace/canopen_test_ws/src/canopen_bringup': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/freeze/workspace/canopen_test_ws/build/canopen_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/freeze/workspace/canopen_test_ws/install/canopen_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/canopen_bringup build --build-base /home/freeze/workspace/canopen_test_ws/build/canopen_bringup/build install --record /home/freeze/workspace/canopen_test_ws/build/canopen_bringup/install.log --single-version-externally-managed install_data
+[1.501s] running egg_info
+[1.526s] writing ../../build/canopen_bringup/canopen_bringup.egg-info/PKG-INFO
+[1.526s] writing dependency_links to ../../build/canopen_bringup/canopen_bringup.egg-info/dependency_links.txt
+[1.526s] writing entry points to ../../build/canopen_bringup/canopen_bringup.egg-info/entry_points.txt
+[1.526s] writing requirements to ../../build/canopen_bringup/canopen_bringup.egg-info/requires.txt
+[1.526s] writing top-level names to ../../build/canopen_bringup/canopen_bringup.egg-info/top_level.txt
+[1.575s] reading manifest file '../../build/canopen_bringup/canopen_bringup.egg-info/SOURCES.txt'
+[1.576s] writing manifest file '../../build/canopen_bringup/canopen_bringup.egg-info/SOURCES.txt'
+[1.576s] running build
+[1.576s] running build_py
+[1.576s] running install
+[1.586s] running install_lib
+[1.612s] running install_data
+[1.613s] copying config/ZeroErr_Driver_V1.5.eds -> /home/freeze/workspace/canopen_test_ws/install/canopen_bringup/share/canopen_bringup/config
+[1.613s] running install_egg_info
+[1.640s] removing '/home/freeze/workspace/canopen_test_ws/install/canopen_bringup/lib/python3.12/site-packages/canopen_bringup-0.0.0-py3.12.egg-info' (and everything under it)
+[1.640s] Copying ../../build/canopen_bringup/canopen_bringup.egg-info to /home/freeze/workspace/canopen_test_ws/install/canopen_bringup/lib/python3.12/site-packages/canopen_bringup-0.0.0-py3.12.egg-info
+[1.641s] running install_scripts
+[1.814s] Installing pp_set_target script to /home/freeze/workspace/canopen_test_ws/install/canopen_bringup/lib/canopen_bringup
+[1.815s] writing list of installed files to '/home/freeze/workspace/canopen_test_ws/build/canopen_bringup/install.log'
+[1.896s] Invoked command in '/home/freeze/workspace/canopen_test_ws/src/canopen_bringup' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/freeze/workspace/canopen_test_ws/build/canopen_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/freeze/workspace/canopen_test_ws/install/canopen_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/canopen_bringup build --build-base /home/freeze/workspace/canopen_test_ws/build/canopen_bringup/build install --record /home/freeze/workspace/canopen_test_ws/build/canopen_bringup/install.log --single-version-externally-managed install_data

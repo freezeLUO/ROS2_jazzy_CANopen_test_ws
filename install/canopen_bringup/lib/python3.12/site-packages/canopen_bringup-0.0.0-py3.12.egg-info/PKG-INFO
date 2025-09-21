@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: canopen-bringup
+Version: 0.0.0
+Summary: Bringup for ZeroErr motor via ros2_canopen (CiA402, Profile Position).
+Maintainer: freeze
+Maintainer-email: freeze@todo.todo
+License: Apache-2.0
